@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jenifer — Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<meta name="description" content="Jenifer — 2nd year CSE (Cyber Security) student, Web Development &amp; UI/UX portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="side-brand">Jenifer<span>.</span></div>
+    <nav class="side-links" id="sideLinks">
+      <a href="#home"><i class="fa-solid fa-house"></i>Home</a>
+      <a href="#about"><i class="fa-solid fa-user"></i>About</a>
+      <a href="#skills"><i class="fa-solid fa-code"></i>Skills</a>
+      <a href="#projects"><i class="fa-solid fa-diagram-project"></i>Projects</a>
+      <a href="#certificates"><i class="fa-solid fa-award"></i>Certificates</a>
+      <a href="#contact"><i class="fa-solid fa-envelope"></i>Contact</a>
+    </nav>
+    <div class="side-footer">© 2026 Jenifer</div>
+  </aside>
+
+  <main class="content">
+
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="hi">Hi, I'm</div>
+          <h1>Jenifer</h1>
+          <div class="role">2nd Year CSE (Cyber Security) Student · Web Development &amp; UI/UX</div>
+          <p class="desc">I'm a second-year Computer Science student specializing in Cyber Security, currently learning web development and UI/UX design. I enjoy designing clean interfaces and turning them into working websites — and I'm always looking for the next project to learn from.</p>
+          <div class="hero-actions">
+            <a href="resume/Jenifer_resume.pdf"
+   download="resume/Jenifer_resume.pdf" class="btn btn-primary" id="resumeBtn"><i class="fa-solid fa-download"></i> Download Resume</a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+          <div class="social-row" style="margin-top:1.8rem;">
+            <a href="https://www.linkedin.com/in/jenifer-s-938635398/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://wa.me/9962335942" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://www.instagram.com/jeni_._07/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://github.com/Jenifercyber-07" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+        <div class="profile-container">
+    <div class="profile-glow"></div>
+
+    <img src="images/profile.png" alt="Jenifer" class="profile-img">
+</div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div>
+          <div class="eyebrow">About</div>
+          <h2>About Me</h2>
+          <p style="margin-top:1.1rem;">I'm Jenifer, a second-year Computer Science student specializing in Cyber Security. Alongside my core coursework, I've been teaching myself web development and UI/UX design — I like the process of sketching an interface, then building it out in real code until it matches what I imagined.</p>
+          <p>I'm comfortable across the fundamentals of programming and I'm actively building small real-world projects to strengthen my front-end and design skills. My goal is to grow into a developer who can design and build a product end-to-end.</p>
+        </div>
+        <div class="edu-card">
+          <span class="tag">Currently Studying</span>
+          <h3>B.E. — CSE (Cyber Security)</h3>
+          <div class="school">Prince Dr. K. Vasudevan College of Engineering and Technology</div>
+          <dl>
+            <div class="row"><dt>Year</dt><dd>2nd Year</dd></div>
+            <div class="row"><dt>Branch</dt><dd>Computer Science &amp; Engineering - Cyber Security</dd></div>
+            <div class="row"><dt>Status</dt><dd>Currently pursuing</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Skills</div>
+          <h2>What I work with</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card"><i class="fa-brands fa-java"></i><span>Java</span></div>
+          <div class="skill-card"><i class="fa-brands fa-python"></i><span>Python</span></div>
+          <div class="skill-card"><i class="fa-solid fa-code"></i><span>C++</span></div>
+          <div class="skill-card"><i class="fa-solid fa-globe"></i><span>Web Development</span></div>
+          <div class="skill-card"><i class="fa-solid fa-pen-ruler"></i><span>UI / UX Design</span></div>
+          <div class="skill-card"><i class="fa-solid fa-diagram-project"></i><span>OOPs</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Projects</div>
+          <h2>My Work</h2>
+        </div>
+
+        <div class="proj-sub">Real-Time Projects</div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="cover"><img src="images/ags-college.png" alt="AGS College Website"></div>
+            <div class="project-body">
+              <h3>AGS College Website</h3>
+              <p>
+A responsive college website developed for AGS College with pages for Home, About, Courses, Admissions, Faculty, Gallery and Contact.
+</p>
+              <div class="badges"><span class="badge">HTML5</span><span class="badge">CSS</span><span class="badge">JavaScript</span></div>
+              <div class="card-actions">
+                <a href="https://github.com/Jenifercyber-07/AGS-college" target="_blank" rel="noopener" class="btn btn-ghost btn-sm"><i class="fa-brands fa-github"></i> View GitHub</a>
+                <a href="https://jenifercyber-07.github.io/AGS-college/" target="_blank" rel="noopener" class="btn btn-primary btn-sm"><i class="fa-solid fa-play"></i> Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="cover"><img src="images/inventory.png" alt="Inventory System"></div>
+            <div class="project-body">
+              <h3>Inventory System</h3>
+             <p>Java OOP application for managing products, stock updates,
+        billing and inventory records.</p>
+              <div class="badges"><span class="badge">Java</span><span class="badge">OOPS</span></div>
+              <div class="card-actions">
+                <a href="https://github.com/Jenifercyber-07/OOPS" target="_blank" rel="noopener" class="btn btn-ghost btn-sm"><i class="fa-brands fa-github"></i> View GitHub</a>
+               
+            </div>
+          </article>
+        </div>
+<!-- Other Projects -->
+<div class="proj-sub">Other Projects</div>
+
+<div class="projects-slider-wrapper">
+
+    <button class="slider-btn left" id="projectPrev">
+        <i class="fa-solid fa-chevron-left"></i>
+    </button>
+
+    <div class="projects-slider" id="projectsSlider">
+
+        <!-- Project 1 -->
+        <article class="project-card">
+            <div class="cover">
+                <img src="images/ticket.png" alt="Movie Ticket Booking">
+            </div>
+
+            <div class="project-body">
+                <h3>Movie Ticket Booking</h3>
+
+                <p>
+                    A Java OOP-based movie ticket booking system for managing movie schedules,
+                    seat reservations, and ticket bookings.
+                </p>
+
+                <div class="badges">
+                    <span class="badge">Java</span>
+                    <span class="badge">OOPS</span>
+                </div>
+
+                <div class="card-actions">
+                    <a href="https://github.com/Jenifercyber-07/OOPS"
+                       target="_blank"
+                       class="btn btn-ghost btn-sm">
+                        <i class="fa-brands fa-github"></i>
+                        View GitHub
+                    </a>
+                </div>
+
+            </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card">
+
+            <div class="cover">
+                <img src="images/hospital.png" alt="Hospital Management System">
+            </div>
+
+            <div class="project-body">
+
+                <h3>Hospital Management System</h3>
+
+                <p>
+                    A Java OOP-based hospital management system for managing patient records,
+                    doctor details, appointments, and billing efficiently.
+                </p>
+
+                <div class="badges">
+                    <span class="badge">Java</span>
+                    <span class="badge">OOPS</span>
+                </div>
+
+                <div class="card-actions">
+                    <a href="https://github.com/Jenifercyber-07/OOPS"
+                       target="_blank"
+                       class="btn btn-ghost btn-sm">
+                        <i class="fa-brands fa-github"></i>
+                        View GitHub
+                    </a>
+                </div>
+
+            </div>
+
+        </article>
+        <article class="project-card">
+
+            <div class="cover">
+                <img src="images/vehicle.png" alt="vehicle Hierarchy System">
+            </div>
+
+            <div class="project-body">
+
+                <h3>vehicle Management System</h3>
+
+                <p>
+                    A Java OOP-based vehicle management system for managing vehicle records, registrations, maintenance, and ownership details efficiently.
+                </p>
+
+                <div class="badges">
+                    <span class="badge">Java</span>
+                    <span class="badge">OOPS</span>
+                </div>
+
+                <div class="card-actions">
+                    <a href="https://github.com/Jenifercyber-07/OOPS"
+                       target="_blank"
+                       class="btn btn-ghost btn-sm">
+                        <i class="fa-brands fa-github"></i>
+                        View GitHub
+                    </a>
+                </div>
+
+            </div>
+
+        </article>
+        <article class="project-card">
+
+            <div class="cover">
+                <img src="images/rock.png" alt="Rock paper ">
+            </div>
+
+            <div class="project-body">
+
+                <h3>Rock Paper Scissors</h3>
+
+                <p>
+                    A Python-based Rock Paper Scissors game that allows users to play against the computer with random move generation and score tracking.
+                </p>
+
+                <div class="badges">
+                    <span class="badge">Python</span>
+                </div>
+
+                <div class="card-actions">
+                    <a href="https://github.com/Jenifercyber-07/PYTHON"
+                       target="_blank"
+                       class="btn btn-ghost btn-sm">
+                        <i class="fa-brands fa-github"></i>
+                        View GitHub
+                    </a>
+                </div>
+
+            </div>
+
+        </article>
+        
+
+        
+    </div>
+
+    <button class="slider-btn right" id="projectNext">
+        <i class="fa-solid fa-chevron-right"></i>
+    </button>
+
+</div>
+      </div>
+    </section>
+
+    <section id="certificates">
+  <div class="wrap">
+
+    <div class="section-head">
+      <div class="eyebrow">Certificates</div>
+      <h2>Certifications</h2>
+    </div>
+
+    <div class="cert-grid">
+
+      <!-- Microsoft -->
+      <div class="cert-card">
+        <i class="fa-solid fa-certificate badge-icon"></i>
+
+        <h3>Microsoft Applied Skills</h3>
+
+        <div class="source">
+          Microsoft • 2 Certificates
+        </div>
+
+        <a href="certificates/microsoft.pdf"
+           target="_blank"
+           class="btn btn-ghost btn-sm">
+
+          <i class="fa-solid fa-eye"></i>
+          View Certificates
+
+        </a>
+      </div>
+
+      <!-- Scalar -->
+      <div class="cert-card">
+        <i class="fa-solid fa-certificate badge-icon"></i>
+
+        <h3>Java Development</h3>
+
+        <div class="source">
+          Scalar • 2 Certificates
+        </div>
+
+        <a href="certificates/scalar.pdf"
+           target="_blank"
+           class="btn btn-ghost btn-sm">
+
+          <i class="fa-solid fa-eye"></i>
+          View Certificates
+
+        </a>
+      </div>
+
+      <!-- freeCodeCamp -->
+      <div class="cert-card">
+        <i class="fa-solid fa-certificate badge-icon"></i>
+
+        <h3>Responsive Web Design</h3>
+
+        <div class="source">
+          freeCodeCamp • 2 Certificates
+        </div>
+
+        <a href="certificates/freecodecamp.pdf"
+           target="_blank"
+           class="btn btn-ghost btn-sm">
+
+          <i class="fa-solid fa-eye"></i>
+          View Certificates
+
+        </a>
+      </div>
+
+      <!-- Anthropic -->
+      <div class="cert-card">
+        <i class="fa-solid fa-certificate badge-icon"></i>
+
+        <h3>Anthropic AI Courses</h3>
+
+        <div class="source">
+          Anthropic • 15 Certificates
+        </div>
+
+        <a href="certificates/anthropic.pdf"
+           target="_blank"
+           class="btn btn-ghost btn-sm">
+
+          <i class="fa-solid fa-eye"></i>
+          View Certificates
+
+        </a>
+      </div>
+
+      <!-- NPTEL -->
+      <div class="cert-card">
+        <i class="fa-solid fa-certificate badge-icon"></i>
+
+        <h3>Cloud Computing</h3>
+
+        <div class="source">
+          NPTEL • 1 Certificate
+        </div>
+
+        <a href="certificates/nptel-certificate.pdf"
+           target="_blank"
+           class="btn btn-ghost btn-sm">
+
+          <i class="fa-solid fa-eye"></i>
+          View Certificate
+
+        </a>
+      </div>
+      <div class="cert-card">
+        <i class="fa-solid fa-certificate badge-icon"></i>
+
+        <h3>Infosys Spring Board</h3>
+
+        <div class="source">
+          Infosys • 2 Certificate
+        </div>
+
+        <a href="certificates/infosys.pdf"
+           target="_blank"
+           class="btn btn-ghost btn-sm">
+
+          <i class="fa-solid fa-eye"></i>
+          View Certificate
+
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+    <section id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-info">
+          <div class="eyebrow">Contact</div>
+          <h2>Get In Touch</h2>
+          <p style="margin-top:1rem;">Have an opportunity, project idea, or just want to connect? Reach out through any of the channels below.</p>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-envelope"></i><a href="mailto:jenifer200807@gmail.com">jenifer200807@gmail.com</a></li>
+            <li><i class="fa-solid fa-phone"></i><a href="tel:+91XXXXXXXXXX">+91 9962335942</a></li>
+            <li><i class="fa-brands fa-linkedin-in"></i><a href="https://www.linkedin.com/in/jenifer-s-938635398/" target="_blank" rel="noopener">linkedin.com/in/jenifer</a></li>
+            <li><i class="fa-brands fa-github"></i><a href="https://github.com/Jenifercyber-07" target="_blank" rel="noopener">github.com/jenifer</a></li>
+          </ul>
+        </div>
+        <div class="contact-card">
+          <p>I'm always open to discussing internship opportunities, collaborations, or just talking about web development and design. Drop a message on WhatsApp or email — I usually reply within a day.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Jenifer — Built with HTML, CSS &amp; JavaScript.</p>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="certModal">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+    <div class="cover" id="modalImg" style="aspect-ratio:16/10;">Certificate image</div>
+    <h3 id="modalTitle"></h3>
+    <div class="source" id="modalSource"></div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
